@@ -1,0 +1,68 @@
+{
+  "name": "beam-term",
+  "version": "1.0.0",
+  "description": "Zero-config local Wi-Fi & QR code P2P file, text, and clipboard beam utility across terminal, mobile, and desktop.",
+  "keywords": [
+    "beam",
+    "file-transfer",
+    "qr-code",
+    "wifi-transfer",
+    "terminal-sharing",
+    "clipboard",
+    "cli",
+    "p2p",
+    "developer-tools"
+  ],
+  "author": "authoritydmc",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/authoritydmc/beam-term.git"
+  },
+  "bugs": {
+    "url": "https://github.com/authoritydmc/beam-term/issues"
+  },
+  "homepage": "https://github.com/authoritydmc/beam-term#readme",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "beam-term": "./dist/cli.js",
+    "beamx": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "tsx --test src/test/beam-term.test.ts",
+    "lint": "eslint src/ --ext .ts",
+    "prepublishOnly": "npm run build && npm test",
+    "release:patch": "npm version patch && git push origin main --follow-tags",
+    "release:minor": "npm version minor && git push origin main --follow-tags",
+    "release:major": "npm version major && git push origin main --follow-tags"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "qr-term": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsup": "^8.2.4",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
