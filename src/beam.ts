@@ -1,6 +1,6 @@
 import path from "path";
 import fs from "fs";
-import { renderQR } from "qr-term";
+import { renderQR } from "./utils/qr.js";
 import { BeamPayload, BeamOptions, BeamServerInstance } from "./types.js";
 import { BeamServer } from "./server.js";
 import {
