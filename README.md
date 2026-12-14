@@ -16,7 +16,7 @@ Instantly transfer tokens, URLs, snippets, or files from your terminal or remote
 
 - 📱 **Zero Mobile App Required**: Point your phone camera at your terminal screen to scan the QR code and instantly download the file or copy text to clipboard.
 - 🚀 **Zero-Config LAN Discovery**: Automatically senses your local network interface (`192.168.x.x`, `10.x.x.x`) and binds to an ephemeral HTTP server.
-- ⚡ **Powered by `qr-term`**: Renders sharp inline QR codes directly in your shell (PowerShell, Bash, Zsh, macOS Terminal, iTerm2, Kitty).
+- ⚡ **Built-in QR Renderer**: Renders sharp inline QR codes directly in your shell (PowerShell, Bash, Zsh, macOS Terminal, iTerm2, Kitty) — no external QR service or heavy dependencies.
 - 🔒 **PIN Authentication**: Optional 4-digit PIN protection (`--pin 1234`) to prevent unauthorized LAN access.
 - 📥 **Two-Way Receive Mode**: Start `beamx --receive` to drop files/photos from your phone directly into your current terminal directory.
 - 🛡️ **Auto-Termination (`--once`)**: Shuts down the temporary HTTP server as soon as the file or text has been retrieved.

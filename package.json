@@ -1,6 +1,6 @@
 {
   "name": "beam-term",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Zero-config local Wi-Fi & QR code P2P file, text, and clipboard beam utility across terminal, mobile, and desktop.",
   "keywords": [
     "beam",
